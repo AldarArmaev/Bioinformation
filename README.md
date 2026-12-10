@@ -10,6 +10,4 @@
 
 PCA, кластеризация K-Means и оценка Silhouette Score.
 
-Для запуска откройте ноутбук в Google Colab, загрузите FASTA-файлы и выполните все ячейки.
-
 Библиотеки: BioPython, propy3, pandas, NumPy, scikit-learn, SciPy, Matplotlib.
